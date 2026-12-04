@@ -51,7 +51,8 @@ npm run serve          # = npm run build && node server/src/main.ts
 
 ## 界面
 
-```
+<img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/92f3d8c0-53a6-4729-a243-ed3deab11c4c" />
+
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ◈ MockGPS  ●已连接   [瓦片源▾] [坐标系▾]        8.3 km/h        [设备▾]      │
 ├──────────────┬────────────────────────────────────────────┬──────────────────┤
