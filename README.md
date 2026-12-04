@@ -52,7 +52,8 @@ npm run serve          # = npm run build && node server/src/main.ts
 ## 界面
 
 <img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/92f3d8c0-53a6-4729-a243-ed3deab11c4c" />
-![Uploading image.png…]()
+<img width="1920" height="903" alt="image" src="https://github.com/user-attachments/assets/35566740-7323-4a06-9a56-15896e0fb7eb" />
+
 
 
 ### 三种鼠标定位模式
