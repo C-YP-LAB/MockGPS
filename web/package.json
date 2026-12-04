@@ -1,0 +1,23 @@
+{
+  "name": "mockgps-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json --output human"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/leaflet": "^1.9.23",
+    "svelte": "^5.60.0",
+    "svelte-check": "^4.7.9",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.1"
+  }
+}

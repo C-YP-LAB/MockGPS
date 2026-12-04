@@ -1,0 +1,35 @@
+{
+  "name": "mockgps",
+  "private": true,
+  "version": "1.0.0",
+  "description": "本地模拟定位器 — 实时位置设备模拟 + 地图 + Excel 轨迹回放 + 供其他项目读取的 API",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm -w server run dev",
+    "dev:web": "npm -w web run dev",
+    "start": "npm -w server run start",
+    "build": "npm -w web run build",
+    "serve": "npm run build && npm -w server run start:prod",
+    "test": "npm -w server test",
+    "test:e2e": "node scripts/e2e.mjs",
+    "verify:tiles": "node scripts/verify-tiles.mjs",
+    "verify:warn": "node scripts/verify-warn.mjs",
+    "verify:nav": "node scripts/verify-nav.mjs",
+    "verify:pick": "node scripts/verify-pick.mjs",
+    "typecheck": "npm -w server run typecheck && npm -w web run check",
+    "clean:data": "node scripts/clean-data.mjs",
+    "clean:data:dry": "node scripts/clean-data.mjs --dry-run",
+    "sample": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/make-sample.ps1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
