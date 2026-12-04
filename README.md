@@ -513,5 +513,3 @@ E2E 覆盖的实际行为：首屏无致命错误卡片、Leaflet 瓦片 56/56 �
 
 本项目仅用于本地开发与测试。使用**高德瓦片**时请注意其服务条款（非官方端点为个人调试用途）；商用请申请官方 key，
 或改用 OpenStreetMap / 天地图 / Carto。
-
-Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
